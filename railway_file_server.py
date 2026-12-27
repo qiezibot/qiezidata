@@ -2223,7 +2223,7 @@ async def exc_handler(request: Request, exc: Exception):
 
 
 
-_LOGIN = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>茄子数据</title><style>
+_LOGIN = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>九月数据</title><style>
 
 
 
@@ -2316,7 +2316,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 
 
 
-<h1>茄子数据</h1><p class="subtitle">文件管理 v2.1</p>
+<h1>九月数据</h1><p class="subtitle">文件管理 v2.1</p>
 
 
 
@@ -2423,7 +2423,7 @@ function validateRegister(){var p1=document.getElementById('regPass').value;if(p
 
 
 
-_ADMIN = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>管理后台 - 茄子数据</title><style>
+_ADMIN = """<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>管理后台 - 九月数据</title><style>
 
 
 
@@ -2642,7 +2642,7 @@ progress{width:100%;height:6px;border-radius:3px;margin-top:10px;display:none}
 
 
 
-<span class="logo">茄子数据</span>
+<span class="logo">九月数据</span>
 
 
 
